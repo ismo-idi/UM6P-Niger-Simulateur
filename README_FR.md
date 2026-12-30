@@ -1,127 +1,44 @@
 # UM6P-Niger Simulateurs de Concours (écrit, oral)
 
-**Version actuelle :** Computer Science — Épreuve écrite — 200 QCM  
+**Version actuelle :** 11 modules · 1 500 fiches
 **Auteur :** Assoumane Idi Ismaël  
 **Contact :** ismael.idi@um6p.ma
 
-## Objectif du projet
+Initiative pédagogique indépendante destinée aux candidats nigériens. Les formats s’inspirent de sessions antérieures et peuvent évoluer. Les corrections sont proposées à des fins d’entraînement.
 
-**UM6P-Niger Simulateurs de Concours (écrit, oral)** est une initiative pédagogique indépendante destinée à aider les candidats nigériens à préparer les concours et entretiens d’admission à l’UM6P.
+[Site public](https://ismo-idi.github.io/UM6P-Niger-Simulateur/) · La version locale peut être plus récente.
 
-Le projet contient actuellement des modules interactifs de préparation aux entretiens oraux et aux épreuves écrites, avec des questions, des corrections, des catégories de révision et des entraînements au format concours.
+## Contenu
 
-L’objectif est de fournir aux candidats un outil sérieux, accessible et bien structuré, tout en encourageant le travail rigoureux, le raisonnement autonome et l’utilisation responsable des contenus.
+| Préparation | Fiches | Séries |
+|---|---:|---|
+| SASE oral | 140 | Entraînement libre |
+| SASE Horizon | 32 | 4 quiz en anglais de 12 minutes chacun, corrigés en français |
+| SASE psychotechnique | 20 | 1 parcours de 30 minutes en 5 étapes |
+| Économie quantitative | 48 | Entraînement oral libre |
+| AEPP oral | 120 | Entraînement libre |
+| Computer Science post-bac | 200 | 5 × 30 sans durée imposée |
+| Médecine et Pharmacie | 400 communes | 4 × 60 sans durée imposée |
+| Soins infirmiers | 150 | 2 sujets de sciences de 120 min et 2 de culture générale de 90 min |
+| Diplôme d’Architecte | 150 | 3 × 42 en 60 min |
+| RESMA | 120 étapes | 2 sujets de 180 min |
+| Technologies industrielles pour l’usine du futur | 120 étapes | 2 sujets de 180 min |
 
-## État actuel du projet
+Les deux Masters techniques proposent chacun 24 études de 5 étapes. Quatre nouvelles études par Master sont réservées à la révision. Les 25 séries et parcours réutilisent les banques. La banque FMS signale 16 rappels dans les fiches de révision. Les 1 500 fiches représentent 1 484 contenus distincts après comparaison des énoncés, supports et options hors ordre. Les simulations des Masters reprennent des thèmes et des durées historiques avec des exercices originaux. Le découpage ne reproduit pas exactement les annales.
 
-La version actuelle contient les modules suivants :
+## Utilisation
 
-- **SASE — Oral :** 140 questions.
-- **Master Analyse Economique et Politiques Publiques (FGSES) — Oral :** 120 questions.
-- **Computer Science (UM6P-CC) — Écrit :** 200 QCM.
+Ouvrir le lien HTTPS dans Chrome sous Android ou Safari sur iPhone. Éviter les aperçus de messagerie. Filtrer les formations disponibles, puis choisir une épreuve. En révision, rechercher une notion ou tirer une question. Les réponses personnelles servent de guides à adapter à son propre parcours.
 
-La plateforme contient actuellement **460 questions/cartes** au total.
+En concours, sélectionner les options éventuelles avant de commencer. Une question peut rester vide. La remise est définitive et l’expiration déclenche le bilan. Une réponse multiple doit être exacte. En architecture, selon le barème de l’épreuve technique 2025, les points sont +3 pour une bonne réponse, 0 pour une erreur et −1 pour une absence. Les autres QCM utilisent une notation d’entraînement +1/0/0. Les réponses libres se comparent au corrigé après remise. Elles ne produisent aucune note automatique. En concours, la tentative en cours reste temporairement dans sessionStorage si disponible. Quand la fenêtre perd le focus, les questions sont masquées. « Reprendre l’épreuve » les affiche à nouveau. Le chrono continue. La reprise après actualisation nécessite le même onglet, un stockage de session disponible et une page encore accessible. Sur Android, le gestionnaire de fichiers peut ne plus autoriser la réouverture du HTML. Dans ce cas, privilégier la version web. Le bouton « Rafraîchir l’affichage » fonctionne sans relire le fichier tant que la page est ouverte. Après remise ou abandon, la sauvegarde est retirée. Le bilan reste visible jusqu’à la sortie. En révision, aucune sauvegarde applicative. En cas de blocage du stockage, garder l’onglet ouvert sans actualiser. Aucun compte, envoi de réponses ou accès aux fichiers du candidat. Éviter les données personnelles et sur un appareil partagé, remettre ou abandonner la copie et quitter le bilan avant de fermer l’onglet.
 
-## Modules disponibles
+La version autonome contient toutes les banques dans un seul fichier. Une fois téléchargée et extraite, elle fonctionne sans réseau. La version modulaire réclame l’accès aux fichiers de chaque banque lors de sa première ouverture. Les volumes et les durées de SASE sont des choix pédagogiques.
 
-### 1. SASE — Oral
+## Développement
 
-Ce module prépare les candidats post-bac à l’entretien oral de :
+Le portail charge uniquement la banque demandée depuis data/. Les fichiers JavaScript contiennent uniquement des données éditoriales de confiance. Les champs de figure et de correction HTML hérités demandent une vérification manuelle avant chaque ajout. Ne jamais y injecter un document externe.
 
-**Bachelor of Science in Applied Sciences and Business (SASE)**
-
-Il contient des questions sur la motivation, l’UM6P/SASE, le Niger et la contribution au pays, les mathématiques, les sciences, des bases d’économie/business et l’anglais.
-
-### 2. Master Analyse Economique et Politiques Publiques (FGSES) — Oral
-
-Ce module prépare les candidats à l’entretien oral de :
-
-**Master Analyse Economique et Politiques Publiques (FGSES)**
-
-Il contient des questions sur la motivation, les mathématiques, les statistiques, l’économétrie, la microéconomie, la macroéconomie, les politiques publiques, l’actualité économique et l’anglais.
-
-### 3. Computer Science (UM6P-CC) — Épreuve écrite
-
-Ce module prépare les candidats à l’épreuve écrite de :
-
-**Cycle Préparatoire Intégré au Cycle Ingénieur en Computer Sciences (BAC+5) (UM6P-CC)**
-
-Il contient **200 QCM** couvrant :
-
-- suites et limites ;
-- fonctions, exponentielle, logarithme et continuité ;
-- dérivation et intégration ;
-- équations différentielles ;
-- nombres complexes ;
-- trigonométrie ;
-- probabilités et dénombrement ;
-- algèbre, arithmétique et logique ;
-- géométrie ;
-- culture scientifique générale.
-
-Il inclut également un mode révision et des entraînements de type concours blanc.
-
-## Utilisation recommandée
-
-Les candidats doivent utiliser cette plateforme comme un outil de préparation, et non comme un remplacement du travail personnel sérieux.
-
-Méthode recommandée :
-
-1. Ouvrir la plateforme avec un navigateur moderne.
-2. Choisir le programme et le type d’épreuve.
-3. Travailler par catégorie en mode révision.
-4. Essayer de répondre avant d’afficher la correction.
-5. Revoir attentivement les erreurs.
-6. Utiliser les parties concours blanc pour simuler les conditions d’examen.
-7. Reprendre les notions faibles avec les cours, manuels et ressources officielles.
-
-Pour les modules écrits en QCM, il faut d’abord résoudre chaque question seul avant d’afficher la correction.
-
-Pour les modules oraux, il faut répondre à voix haute avant de lire les pistes proposées.
-
-## Comment ouvrir la plateforme
-
-Ouvrir `index.html` avec un navigateur moderne :
-
-- Google Chrome ;
-- Safari ;
-- Firefox ;
-- Microsoft Edge.
-
-Pour téléphone :
-
-- Android : utiliser de préférence Chrome.
-- iPhone : utiliser de préférence Safari.
-
-Éviter d’ouvrir le fichier directement dans ChatGPT, l’aperçu WhatsApp, l’aperçu mail ou certaines visionneuses HTML limitées, car certaines fonctionnalités interactives peuvent ne pas fonctionner correctement.
-
-Pour une meilleure expérience, utiliser le lien GitHub Pages lorsqu’il sera disponible.
-
-## GitHub Pages
-
-Ce projet est pensé pour être compatible avec GitHub Pages.
-
-Structure recommandée du dépôt :
-
-```text
-/
-├── index.html
-├── README.md
-├── README_FR.md
-├── LICENSE.md
-├── LICENCE_FR.md
-├── TERMS_OF_USE.md
-├── CONDITIONS_UTILISATION.md
-└── assets/
-```
-
-Pour publier avec GitHub Pages :
-
-1. Créer un dépôt GitHub.
-2. Ajouter `index.html` et les fichiers Markdown de documentation.
-3. Aller dans **Settings → Pages**.
-4. Sélectionner la branche principale et le dossier racine.
-5. Sauvegarder et attendre la génération du lien public.
+Depuis le dossier du site, lancer `python3 tests/check.py`, puis `python3 build.py ../UM6P-Niger.html` pour la version autonome. Pour tester dans un environnement équipé de Node et Playwright, lancer `node tests/browser.cjs ../UM6P-Niger.html` puis `node tests/scoring.cjs && node tests/full.cjs ../UM6P-Niger.html && node tests/reprise.cjs ../UM6P-Niger.html && node tests/mobile-refresh.cjs ../UM6P-Niger.html && node tests/rc.cjs ../UM6P-Niger.html && node tests/release.cjs ../UM6P-Niger.html`. Pour servir le site localement, utiliser `python3 -m http.server 8000 --bind 127.0.0.1` depuis ce dossier uniquement. Les visiteurs n’ont besoin d’aucune installation.
 
 ## Droits d’utilisation
 
@@ -141,10 +58,12 @@ Voir :
 Réalisé par :
 
 **Assoumane Idi Ismaël**  
-**ismel.idi@um6p.ma**
+**ismael.idi@um6p.ma**
 
 ## Avertissement
 
 Ce projet est une initiative pédagogique indépendante. Il ne s’agit pas d’une plateforme officielle d’admission de l’UM6P, sauf mention explicite de l’UM6P.
 
 Les contenus sont préparés pour aider les candidats à réviser et à s’entraîner. Ils ne garantissent ni l’admission, ni la sélection, ni la réussite à un concours. Les utilisateurs restent responsables de vérifier les informations et de se préparer sérieusement.
+
+Inspiré d'une idée de Raïmatou Kaboré

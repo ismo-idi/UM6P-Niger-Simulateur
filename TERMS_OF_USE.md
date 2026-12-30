@@ -40,7 +40,7 @@ However, users should verify important information with official sources, teache
 
 If you find an error or want to suggest a correction, contact:
 
-**ismaël.idi@um6p.ma**
+**ismael.idi@um6p.ma**
 
 ## 5. Sharing the project
 
